@@ -1,0 +1,299 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #080b18;
+  --panel: #11172a;
+  --border: #252e49;
+  --text: #f3f5ff;
+  --muted: #929db9;
+  --blue: #648cff;
+  --cyan: #45d5e8;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background:
+    radial-gradient(ellipse at 50% -20%, #263b72 0%, transparent 50%),
+    var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.topbar {
+  height: 76px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  background: rgba(8, 11, 24, .88);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  font-weight: 800;
+  background: linear-gradient(135deg, #648cff, #8a52ed);
+  box-shadow: 0 0 25px #648cff55;
+}
+
+.brand h2 {
+  font-size: 17px;
+}
+
+.brand small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.status {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #76e6ba;
+}
+
+.status span {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #48e6a1;
+  border-radius: 50%;
+  margin-right: 5px;
+  box-shadow: 0 0 10px #48e6a1;
+}
+
+.container {
+  width: 88%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.welcome {
+  padding: 65px 0 35px;
+}
+
+.eyebrow {
+  color: var(--cyan);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 13px;
+}
+
+.welcome h1 {
+  font-size: clamp(28px, 5vw, 48px);
+  line-height: 1.2;
+  margin-bottom: 13px;
+}
+
+.welcome h1 span {
+  background: linear-gradient(90deg, #6a9cff, #b17aff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.welcome > p:last-child {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.overview {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.stat, .agent, .command {
+  background: linear-gradient(145deg, #141c32, #101629);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.stat {
+  padding: 22px;
+}
+
+.stat small {
+  font-size: 9px;
+  color: var(--muted);
+  letter-spacing: 1px;
+}
+
+.stat h2 {
+  margin-top: 12px;
+  font-size: 24px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 48px 0 20px;
+}
+
+.section-heading h2 {
+  font-size: 21px;
+}
+
+.tag {
+  font-size: 10px;
+  color: var(--cyan);
+  border: 1px solid #45d5e855;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+.agents {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.agent {
+  padding: 23px;
+  transition: .25s ease;
+}
+
+.agent:hover {
+  transform: translateY(-5px);
+  border-color: var(--blue);
+  box-shadow: 0 12px 35px #648cff18;
+}
+
+.agent-icon {
+  font-size: 30px;
+  margin-bottom: 17px;
+}
+
+.agent h3 {
+  font-size: 15px;
+  margin-bottom: 7px;
+}
+
+.agent p {
+  color: var(--muted);
+  font-size: 11px;
+  margin-bottom: 16px;
+}
+
+.agent-status {
+  color: #70dfac;
+  font-size: 10px;
+}
+
+.command {
+  margin: 40px 0;
+  padding: 25px;
+}
+
+.command h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 115px;
+  resize: vertical;
+  padding: 16px;
+  color: white;
+  background: #090f20;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: var(--blue);
+}
+
+button {
+  margin-top: 15px;
+  padding: 13px 22px;
+  color: white;
+  background: linear-gradient(100deg, #537ef2, #8754df);
+  border: none;
+  border-radius: 9px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.15);
+}
+
+#message {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: var(--muted);
+  font-size: 10px;
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 650px) {
+  .topbar {
+    padding: 0 5%;
+  }
+
+  .container {
+    width: 90%;
+  }
+
+  .overview {
+    gap: 8px;
+  }
+
+  .stat {
+    padding: 13px 9px;
+  }
+
+  .stat small {
+    font-size: 8px;
+  }
+
+  .stat h2 {
+    font-size: 17px;
+  }
+
+  .agents {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .agent {
+    padding: 16px;
+  }
+
+  .agent h3 {
+    font-size: 13px;
+  }
+
+  .welcome {
+    padding-top: 45px;
+  }
+}
