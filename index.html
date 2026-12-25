@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b18">
+  <title>AI Universe | Agent Command Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">AI</div>
+      <div>
+        <h2>AI Universe</h2>
+        <small>Multi-Agent Command Center</small>
+      </div>
+    </div>
+    <div class="status"><span></span> SYSTEM ONLINE</div>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <p class="eyebrow">YOUR PERSONAL AI ECOSYSTEM</p>
+      <h1>Welcome to <span>AI Universe</span></h1>
+      <p>One command. Multiple intelligent agents. One team.</p>
+    </section>
+
+    <section class="overview">
+      <div class="stat">
+        <small>TOTAL AGENTS</small>
+        <h2>05</h2>
+      </div>
+      <div class="stat">
+        <small>ACTIVE TASKS</small>
+        <h2 id="taskCount">00</h2>
+      </div>
+      <div class="stat">
+        <small>PLATFORM</small>
+        <h2>READY</h2>
+      </div>
+    </section>
+
+    <section class="section-heading">
+      <div>
+        <p class="eyebrow">YOUR AI TEAM</p>
+        <h2>Agent Headquarters</h2>
+      </div>
+      <span class="tag">5 AGENTS</span>
+    </section>
+
+    <section class="agents">
+      <article class="agent">
+        <div class="agent-icon">👑</div>
+        <h3>Director AI</h3>
+        <p>Main coordinator</p>
+        <span class="agent-status">● Ready</span>
+      </article>
+      <article class="agent">
+        <div class="agent-icon">🔎</div>
+        <h3>Research AI</h3>
+        <p>Research specialist</p>
+        <span class="agent-status">● Ready</span>
+      </article>
+      <article class="agent">
+        <div class="agent-icon">💻</div>
+        <h3>Developer AI</h3>
+        <p>Development specialist</p>
+        <span class="agent-status">● Ready</span>
+      </article>
+      <article class="agent">
+        <div class="agent-icon">🎨</div>
+        <h3>Creative AI</h3>
+        <p>Creative specialist</p>
+        <span class="agent-status">● Ready</span>
+      </article>
+      <article class="agent">
+        <div class="agent-icon">🛡️</div>
+        <h3>Security AI</h3>
+        <p>Security specialist</p>
+        <span class="agent-status">● Ready</span>
+      </article>
+    </section>
+
+    <section class="command">
+      <p class="eyebrow">COMMAND CENTER</p>
+      <h2>Give your AI team a task</h2>
+      <textarea id="commandInput" placeholder="Example: Research and create a new game idea..."></textarea>
+      <button id="sendCommand">Send Command →</button>
+      <p id="message">Agents are waiting for your first command.</p>
+    </section>
+  </main>
+
+  <footer>AI Universe · Built for intelligent collaboration</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
